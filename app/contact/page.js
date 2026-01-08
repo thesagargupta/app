@@ -10,7 +10,7 @@ export const metadata = {
   keywords: 'contact CA Nehru Place, PD Gupta contact, CA firm address Delhi, book CA consultation',
 }
 
-function ContactPage() {
+export default function ContactPage() {
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
