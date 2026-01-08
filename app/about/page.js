@@ -1,10 +1,13 @@
-'use client'
-
-import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { CheckCircle, Award, Users, TrendingUp, Shield, Target, Heart, Briefcase } from 'lucide-react'
 import Link from 'next/link'
 import Image from 'next/image'
+
+export const metadata = {
+  title: 'About Us - PD GUPTA & CO | Professional CA Firm in Delhi',
+  description: 'Learn about PD GUPTA & CO, a trusted Chartered Accountant firm in Nehru Place, Delhi. Expert team with 15+ years experience in taxation, audit, and compliance services.',
+  keywords: 'About PD Gupta, CA firm Delhi, professional accountants, Nehru Place CA, chartered accountants',
+}
 
 export default function AboutPage() {
   const values = [
