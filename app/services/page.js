@@ -1,12 +1,9 @@
+'use client'
+
+import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { FileText, Calculator, TrendingUp, Building, Shield, Users, ClipboardCheck, BookOpen, CheckCircle, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
-
-export const metadata = {
-  title: 'Our Services - ITR Filing, GST, Tax Planning | PD GUPTA & CO',
-  description: 'Professional CA services: Income Tax Return filing, GST registration & returns, tax planning, company incorporation, audit, accounting, TDS, and ROC compliance in Delhi.',
-  keywords: 'ITR filing Delhi, GST registration, tax planning services, company incorporation, audit services, CA services Nehru Place',
-}
 
 export default function ServicesPage() {
   const services = [

@@ -1,12 +1,9 @@
+'use client'
+
+import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { Star } from 'lucide-react'
 import Link from 'next/link'
-
-export const metadata = {
-  title: 'Client Reviews & Testimonials - 4.9★ Rating | PD GUPTA & CO',
-  description: 'Read 108+ Google reviews from satisfied clients of PD GUPTA & CO. Rated 4.9/5 for professional CA services in Nehru Place, Delhi. Trusted by 1000+ clients.',
-  keywords: 'CA reviews Delhi, PD Gupta reviews, best CA firm testimonials, chartered accountant reviews Nehru Place',
-}
 
 export default function ReviewsPage() {
   const reviews = [

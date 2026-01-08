@@ -1,14 +1,11 @@
+'use client'
+
+import { useState } from 'react'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { Phone, Mail, MapPin, Clock, MessageCircle } from 'lucide-react'
-
-export const metadata = {
-  title: 'Contact Us - Call +91 73030 82229 | PD GUPTA & CO, Nehru Place',
-  description: 'Contact PD GUPTA & CO for professional CA services. Office: Modi Tower, Nehru Place, Delhi. Phone: +91 73030 82229. Open Mon-Sat 10 AM - 7 PM. Book consultation now.',
-  keywords: 'contact CA Nehru Place, PD Gupta contact, CA firm address Delhi, book CA consultation',
-}
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({

@@ -1,13 +1,10 @@
+'use client'
+
+import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { CheckCircle, Award, Users, TrendingUp, Shield, Target, Heart, Briefcase } from 'lucide-react'
 import Link from 'next/link'
 import Image from 'next/image'
-
-export const metadata = {
-  title: 'About Us - PD GUPTA & CO | Professional CA Firm in Delhi',
-  description: 'Learn about PD GUPTA & CO, a trusted Chartered Accountant firm in Nehru Place, Delhi. Expert team with 15+ years experience in taxation, audit, and compliance services.',
-  keywords: 'About PD Gupta, CA firm Delhi, professional accountants, Nehru Place CA, chartered accountants',
-}
 
 export default function AboutPage() {
   const values = [
@@ -23,7 +20,7 @@ export default function AboutPage() {
     'Personalized attention to each client\'s unique requirements',
     'Transparent pricing with no hidden costs',
     'Located in prime business district of Nehru Place, Delhi',
-    'Proven track record with 4.9★ rating and 108+ satisfied clients',
+    'Proven track record with 4.9⭐ rating and 108+ satisfied clients',
     'Expert guidance for individuals, SMEs, startups, and corporates',
     'Efficient processes ensuring timely filing and compliance'
   ]
@@ -65,7 +62,7 @@ export default function AboutPage() {
                   Our team of experienced and certified Chartered Accountants brings deep expertise in Indian taxation laws, GST compliance, corporate regulations, and financial advisory. We are committed to providing honest, transparent, and result-oriented services that help our clients achieve their financial goals.
                 </p>
                 <p>
-                  With a client-centric approach and focus on building long-term relationships, we have earned the trust of over 1000+ clients across various industries. Our 4.9★ Google rating with 108 reviews reflects our commitment to excellence and customer satisfaction.
+                  With a client-centric approach and focus on building long-term relationships, we have earned the trust of over 1000+ clients across various industries. Our 4.9⭐ Google rating with 108 reviews reflects our commitment to excellence and customer satisfaction.
                 </p>
               </div>
             </div>
@@ -127,7 +124,7 @@ export default function AboutPage() {
               <p className="text-blue-100">Satisfied Clients</p>
             </div>
             <div>
-              <div className="text-4xl md:text-5xl font-bold mb-2">4.9★</div>
+              <div className="text-4xl md:text-5xl font-bold mb-2">4.9⭐</div>
               <p className="text-blue-100">Google Rating</p>
             </div>
             <div>
